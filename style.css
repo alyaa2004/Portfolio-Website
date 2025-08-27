@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Menbere:wght@100..700&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+Sunuwar&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    
+    font-family: "Poppins", sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    scroll-behavior:smooth;
+}
+
+header {
+    background-color: rgb(226, 182, 204);
+    width: 100%;
+    position: fixed;
+    z-index:999 ;
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    padding: 5px 100px;
+}
+
+.logo{
+text-decoration: none;
+color: #514a4a;
+text-transform: uppercase;
+font: weight 700px; ;
+font-size: 1.5cm;
+}
+
+.navigation a{
+    color: #514a4a;
+    text-decoration: none;
+    font-size: 0.5cm;
+    font-weight: 100;
+    padding-left: 30px;
+}
+
+.navigation a:hover{
+    color: rgb(8, 8, 8);
+}
+section {
+    padding: 100px 200px;
+}
+
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(img/m.png) no-repeat; 
+    background-size: cover;
+    background-position:  center;
+    background-attachment: fixed;
+}
+.main h2{
+    color: #000;
+    font-size: 0.8cm;
+    font-weight: 200;
+
+}
+.main h2 span{
+    display: inline-block;
+    margin-top: 7px;
+    font-size: 1.5cm;
+    font-weight: 500;
+}
+.main h3 {
+    color: #000;
+    font-size: 1cm;
+    font-weight: 300;
+    letter-spacing: 0.6px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+}
+
+.main-btn{
+    color: #000;
+    background-color: rgb(226, 182, 204);
+    text-decoration: none;
+    font-size: 0.5cm;
+    font-weight: 100px;
+    display: inline-block;
+    padding: 0.5275cm 1cm;
+    letter-spacing: 0.5px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    transition: 0.5s ease;
+}
+.main-btn:hover {
+    background-color: rgb(176, 217, 249);
+    transform: scale(1.1);
+}
+.social-icons a{
+    color: rgb(148, 107, 143);
+    font-size: 0.8cm;
+    padding-right: 10px;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+     color: #514a4a;
+    font-size: 1.7cm;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: rgb(241, 212, 236);
+    width:8cm;
+    box-shadow: 0 3px 20px rgba(1, 1, 1 / 15%);
+    border-radius:6px ;
+    padding: 25px;
+    margin: 8px;
+    transition: 0.7s ease;
+}
+.card:hover {
+    transform: scale(1.1);
+}
+.icon{
+    color:  #c37bab;
+    font-size: 3.5cm;
+    text-align: center;
+
+}
+.info{
+    text-align: center;
+}
+.info h3{
+     color: #514a4a;
+     font-size: 1.1 cm;  
+     font: weight 350px;
+     margin: 10px;
+}
+.info p{
+    font-size:0.38cm ;
+ font: weight 250px;
+  color:  #4c284c;
+     margin: 6px;
+}
+
+.Project{
+    background-color: #f0dbe9;
+
+}
+.Project .content{
+    margin: 20px;
+}
+.Project-card{
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #af93a5;
+    min-height: 6cm;
+    width:8cm;
+    overflow:hidden;
+    border-radius: 10px;
+    margin: 7px;
+    transition: 0.5s ease;
+}
+.Project-card:hover {
+    transform: scale(1.1);
+}
+
+.Project-card:hover .Project-image{
+    opacity:0.3;
+}
+.Project-imge img{
+    width: 100%;
+}
+.Project-info{
+    padding: 0.6;
+}
+.Project-category{
+     font-size:0.5cm ;
+ font: weight 250px;
+  color:  #4c284c;
+     margin: 6px;
+}
+.Project-title{
+    display: flex;
+    justify-content: space-between;
+    text-transform: none;
+    font-weight: 150;
+    margin-top: 7px;
+     font-size:0.38cm ;
+ font: weight 250px;
+  color:  #4c284c;
+     margin: 6px;
+}
+
+
+.more-detalis{
+    text-decoration: rgb(83, 153, 156);
+    color: #648598;
+      font-size:0.333cm ;
+       font: weight 250px;
+}
+.more-detalis:hover{
+    color: #c37bab;
+}
+.Content .icon{
+    color:  #c37bab;
+
+}
+.Content .info h3{
+    color: #514a4a;
+     font-size: 1.1 cm;  
+     font: weight 350px;
+     margin: 10px;
+}
+.Content .info p{
+    font-size:0.38cm ;
+ font: weight 250px;
+  color:  #4c284c;
+     margin: 6px;
+}
+.footer {
+   background-color: rgb(226, 182, 204);
+    color: #4c284c;
+    padding: 0.5cm;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-title{
+    font-size: 0.5cm;
+    font-weight: 100;
+}
+.footer-title-span{
+    color: #4c284c;
+     font-size: 0.9cm;
+}
+footer .social-icons a{
+    font-size: 0.5cm;
+}
